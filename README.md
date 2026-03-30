@@ -1,116 +1,46 @@
-<!DOCTYPE html>
-
-<html>
-
-<head>
-
-&#x20;   <meta charset='utf-8'>
-
-&#x20;   <meta name='viewport' content='width=device-width'>
-
-&#x20;   <title>Privacy Policy - Simple Smart Expense Manager</title>
-
-&#x20;   <style> 
-
-&#x20;       body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 40px; line-height: 1.6; color: #333; max-width: 900px; margin: auto; background-color: #f9f9f9; }
-
-&#x20;       .container { background: white; padding: 40px; border-radius: 12px; shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #eee; }
-
-&#x20;       h1 { color: #4A90D9; }
-
-&#x20;       h3 { color: #1A2340; border-left: 4px solid #4A90D9; padding-left: 10px; margin-top: 30px; }
-
-&#x20;       ul { padding-left: 20px; }
-
-&#x20;       li { margin-bottom: 8px; }
-
-&#x20;   </style>
-
-</head>
-
-<body>
-
-&#x20;   <div class="container">
-
-&#x20;       <h1>Privacy Policy</h1>
-
-&#x20;       <p>This privacy policy applies to the <strong>Simple Smart Expense Manager</strong> app (the "Application") created by <strong>\[Your Name/Company Name]</strong> as a Free service.</p>
-
-
-
-&#x20;       <h3>1. Information Collection and Use</h3>
-
-&#x20;       <p>The Application collects information to provide and improve the service. This includes:</p>
-
-&#x20;       <ul>
-
-&#x20;           <li><strong>Personal Data:</strong> Name and Email address provided during account creation via Google or Email login.</li>
-
-&#x20;           <li><strong>Financial Data:</strong> Expense records, income logs, and invoice history. This data is stored locally on your device and optionally synced to Google Firebase servers.</li>
-
-&#x20;           <li><strong>Technical Data:</strong> Device ID and IP address for analytics and security purposes.</li>
-
-&#x20;       </ul>
-
-
-
-&#x20;       <h3>2. Third-Party Services</h3>
-
-&#x20;       <p>The Application uses third-party services that may collect information used to identify you. Links to their privacy policies:</p>
-
-&#x20;       <ul>
-
-&#x20;           <li><a href="https://www.google.com/policies/privacy/" target="\_blank">Google Play Services</a></li>
-
-&#x20;           <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="\_blank">AdMob (Advertisements)</a></li>
-
-&#x20;           <li><a href="https://firebase.google.com/support/privacy" target="\_blank">Firebase (Cloud Database \& Auth)</a></li>
-
-&#x20;       </ul>
-
-
-
-&#x20;       <h3>3. Data Storage (Offline \& Online)</h3>
-
-&#x20;       <ul>
-
-&#x20;           <li><strong>Local Storage:</strong> All financial data is saved on your device for offline use.</li>
-
-&#x20;           <li><strong>Cloud Sync:</strong> If you are logged in, data is synced to Google Firebase to ensure you don't lose data if you change devices.</li>
-
-&#x20;       </ul>
-
-
-
-&#x20;       <h3>4. Advertisements</h3>
-
-&#x20;       <p>We show ads via Google AdMob. These services may use anonymized device identifiers to show relevant ads. We do not share your private financial data with any advertisers.</p>
-
-
-
-&#x20;       <h3>5. Children's Privacy</h3>
-
-&#x20;       <p>This Application does not address anyone under the age of 13. We do not knowingly collect personal information from children.</p>
-
-
-
-&#x20;       <h3>6. Security</h3>
-
-&#x20;       <p>We use industry-standard security via Google Firebase to protect your data. However, no method of electronic storage is 100% secure.</p>
-
-
-
-&#x20;       <h3>7. Contact Information</h3>
-
-&#x20;       <p>If you have any questions regarding this policy, contact us at: <strong>\[Your Email Address]</strong></p>
-
-&#x20;       
-
-&#x20;       <p style="margin-top: 40px; font-size: 12px; color: #888;">Last updated: March 25, 2024</p>
-
-&#x20;   </div>
-
-</body>
-
-</html>
-
+Privacy Policy for Simple Smart Expense Manager
+Last Updated: March 25, 2025
+This Privacy Policy describes how your personal information is collected, used, and shared when you use the Simple Smart Expense Manager mobile application (the "App").
+1. DATA OWNERSHIP & COLLECTION
+•
+Your Data, Your Control: All financial data entered into this App (transactions, income, budgets, invoices) belongs entirely to you.
+•
+Information You Provide: We collect information you explicitly enter, such as your Name and Email address, when you create an account via Google or Email login.
+•
+Financial Records: The App stores your transaction amounts, categories, dates, and notes to provide expense tracking services.
+2. DATA STORAGE (OFFLINE & ONLINE)
+•
+Local Storage: By default, your data is stored securely on your device’s internal memory. This allows the App to function fully without an internet connection.
+•
+Cloud Synchronization: If you choose to log in, your data is securely synced to Google Firebase servers. This ensures your data is backed up and accessible if you switch devices.
+3. THIRD-PARTY SERVICES
+To provide specific features, we use the following third-party services:
+•
+Google Firebase: Used for secure user authentication and cloud database synchronization.
+•
+Google AdMob: We display advertisements to keep this service free for all users. AdMob may use device identifiers or cookies to serve relevant ads.
+•
+Expo Tools: Used for App stability and system-level features like PDF generation and notifications.
+4. PERMISSIONS
+The App may request the following permissions:
+•
+Internet Access: Required for cloud sync and displaying advertisements.
+•
+Storage/Files: Required to save and share generated PDF reports and invoices.
+•
+Notifications: Required to send you budget alerts and transaction reminders.
+
+5. ADVERTISEMENTS
+We do not share your private financial records or personal notes with any advertisers. Advertisements are served by Google AdMob using anonymous device identifiers.
+6. DATA SECURITY
+We take the security of your data seriously. We use industry-standard encryption provided by Google Firebase to protect your information during transmission and storage. However, please remember that no method of electronic storage is 100% secure.
+7. CHILDREN'S PRIVACY
+This App is not intended for use by children under the age of 13. We do not knowingly collect personal information from children.
+8. YOUR RIGHTS
+You have the right to:
+•
+Access and export your data at any time via the "Reports" section.
+•
+Delete your account and all associated cloud data via the "Settings" menu.
+9. CONTACT US
+If you have any questions or concerns regarding this Privacy Policy, please contact us at: Email: supportcare15@gmail.com
