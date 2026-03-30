@@ -1,4 +1,4 @@
-Privacy Policy for Simple Smart Expense Manager
+                                        Privacy Policy for Simple Smart Expense Manager
 Last Updated: March 25, 2025
 This Privacy Policy describes how your personal information is collected, used, and shared when you use the Simple Smart Expense Manager mobile application (the "App").
 1. DATA OWNERSHIP & COLLECTION
